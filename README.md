@@ -2,41 +2,41 @@
 
 [aiprice.io](https://aiprice.io/?ch=gh-data) 每小时采集一次 AI 相关虚拟商品的在售价格：ChatGPT、Claude、Gemini、Grok 的成品号、代充、会员车位，以及接码、邮箱、虚拟卡等配套商品。本仓库每天把当日快照固化一份 CSV，所以同一口径的历史价格可以直接下载对比。
 
-**数据时间：2026-12-17 18:08（北京时间）** · 快照 `20261217100856-588133e988c5` · 67 个商品 / 16,348 条报价 / 11,049 条有货
+**数据时间：2026-12-18 18:13（北京时间）** · 快照 `20261218101309-2e50072091d0` · 67 个商品 / 16,237 条报价 / 10,954 条有货
 
 ## 当日概览
 
 | 指标 | 数值 |
 | --- | --- |
 | 在比价商品 | 67 |
-| 报价条数 | 16,348 |
-| 有货报价 | 11,049 |
-| 整体有货率 | 67.6% |
-| 0 元商品 | 2 |
-| 最低价中位数（不含 0 元） | ¥27.9 |
+| 报价条数 | 16,237 |
+| 有货报价 | 10,954 |
+| 整体有货率 | 67.5% |
+| 0 元商品 | 1 |
+| 最低价中位数（不含 0 元） | ¥27.5 |
 
 ## 各平台最低价（当日）
 
 | 平台 | 商品数 | 报价 | 有货 | 有货率 | 当日最低价 |
 | --- | --- | --- | --- | --- | --- |
-| ChatGPT | 13 | 8,725 | 6,133 | 70.3% | ¥0.02（ChatGPT 普号） |
-| Gemini | 7 | 2,047 | 1,129 | 55.1% | ¥8.12（谷歌 / 反重力扫码代过 · 教程） |
-| 邮箱 | 5 | 1,354 | 730 | 53.9% | ¥0.01（iCloud 邮箱） |
-| 其他 | 18 | 1,339 | 982 | 73.3% | 免费（Apple ID / 苹果账号） |
-| Claude | 10 | 1,326 | 1,022 | 77.1% | ¥0.25（Claude 普号 / 兑换号） |
-| Grok | 5 | 788 | 542 | 68.8% | ¥0.01（Grok 普号 / 体验号） |
-| 接码 | 9 | 769 | 511 | 66.5% | 免费（真人 / KYC 验证） |
+| ChatGPT | 13 | 8,577 | 5,838 | 68.1% | ¥0.02（ChatGPT 普号） |
+| Gemini | 7 | 1,976 | 1,143 | 57.8% | ¥8（Gemini Plus） |
+| 其他 | 18 | 1,431 | 1,101 | 76.9% | ¥0.01（Muse AI 账号） |
+| 邮箱 | 5 | 1,377 | 784 | 56.9% | ¥0.01（iCloud 邮箱） |
+| Claude | 10 | 1,338 | 1,029 | 76.9% | ¥0.25（Claude 普号 / 兑换号） |
+| 接码 | 9 | 829 | 591 | 71.3% | 免费（真人 / KYC 验证） |
+| Grok | 5 | 709 | 468 | 66.0% | ¥0.01（Grok 普号 / 体验号） |
 
 ## 商品类型分布
 
 | 类型 | 商品数 | 报价 | 有货 | 有货率 |
 | --- | --- | --- | --- | --- |
-| 订阅/会员 | 25 | 10,329 | 7,292 | 70.6% |
-| 成品账号 | 11 | 2,344 | 1,350 | 57.6% |
-| 邮箱/账号 | 5 | 1,354 | 730 | 53.9% |
-| 工具账号 | 12 | 1,126 | 810 | 71.9% |
-| 接码/验证 | 11 | 993 | 713 | 71.8% |
-| 辅助服务 | 1 | 97 | 65 | 67.0% |
+| 订阅/会员 | 25 | 10,078 | 6,911 | 68.6% |
+| 成品账号 | 11 | 2,304 | 1,372 | 59.6% |
+| 邮箱/账号 | 5 | 1,377 | 784 | 56.9% |
+| 工具账号 | 12 | 1,215 | 928 | 76.4% |
+| 接码/验证 | 11 | 1,061 | 804 | 75.8% |
+| 辅助服务 | 1 | 97 | 66 | 68.0% |
 | 虚拟卡 | 1 | 71 | 59 | 83.1% |
 | 礼品卡 | 1 | 34 | 30 | 88.2% |
 
@@ -45,30 +45,30 @@
 | 商品 | 平台 | 类型 | 最低价 | 有货率 | 低价带（前 5 条上下限） |
 | --- | --- | --- | --- | --- | --- |
 | [真人 / KYC 验证](https://aiprice.io/stock/identity-verification/?ch=gh-data) | 接码 | 接码/验证 | 免费 | 0% | 免费 – ¥736.45 |
-| [Apple ID / 苹果账号](https://aiprice.io/stock/apple-id-account/?ch=gh-data) | 其他 | 工具账号 | 免费 | 0% | 免费 – ¥10 |
 | [Grok 普号 / 体验号](https://aiprice.io/stock/grok-account/?ch=gh-data) | Grok | 成品账号 | ¥0.01 | 34% | ¥0.01 – ¥0.03 |
-| [iCloud 邮箱](https://aiprice.io/stock/icloud-email/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.01 | 68% | ¥0.01 – ¥0.02 |
-| [Muse AI 账号](https://aiprice.io/stock/muse-ai-account/?ch=gh-data) | 其他 | 工具账号 | ¥0.01 | 72% | ¥0.01 – ¥0.02 |
-| [ChatGPT 普号](https://aiprice.io/stock/chatgpt-free-account/?ch=gh-data) | ChatGPT | 成品账号 | ¥0.02 | 65% | ¥0.02 – ¥0.02 |
-| [Outlook / Hotmail 邮箱](https://aiprice.io/stock/outlook-account/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.02 | 68% | ¥0.02 – ¥0.02 |
-| [其他邮箱](https://aiprice.io/stock/email-account/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.02 | 72% | ¥0.02 – ¥0.03 |
-| [Gmail / Google 邮箱](https://aiprice.io/stock/gmail-account/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.1 | 46% | ¥0.1 – ¥8 |
-| [通用接码](https://aiprice.io/stock/phone-verification/?ch=gh-data) | 接码 | 接码/验证 | ¥0.14 | 83% | ¥0.14 – ¥1.03 |
+| [iCloud 邮箱](https://aiprice.io/stock/icloud-email/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.01 | 66% | ¥0.01 – ¥0.02 |
+| [Muse AI 账号](https://aiprice.io/stock/muse-ai-account/?ch=gh-data) | 其他 | 工具账号 | ¥0.01 | 79% | ¥0.01 – ¥0.02 |
+| [ChatGPT 普号](https://aiprice.io/stock/chatgpt-free-account/?ch=gh-data) | ChatGPT | 成品账号 | ¥0.02 | 67% | ¥0.02 – ¥0.02 |
+| [Outlook / Hotmail 邮箱](https://aiprice.io/stock/outlook-account/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.02 | 67% | ¥0.02 – ¥0.02 |
+| [其他邮箱](https://aiprice.io/stock/email-account/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.02 | 71% | ¥0.02 – ¥0.03 |
+| [Gmail / Google 邮箱](https://aiprice.io/stock/gmail-account/?ch=gh-data) | 邮箱 | 邮箱/账号 | ¥0.1 | 51% | ¥0.1 – ¥7.15 |
+| [通用接码](https://aiprice.io/stock/phone-verification/?ch=gh-data) | 接码 | 接码/验证 | ¥0.14 | 82% | ¥0.14 – ¥1.03 |
 | [Claude 普号 / 兑换号](https://aiprice.io/stock/claude-account/?ch=gh-data) | Claude | 成品账号 | ¥0.25 | 72% | ¥0.25 – ¥1.78 |
-| [Google / Gemini 接码](https://aiprice.io/stock/google-phone-verification/?ch=gh-data) | 接码 | 接码/验证 | ¥0.25 | 78% | ¥0.25 – ¥0.31 |
+| [Google / Gemini 接码](https://aiprice.io/stock/google-phone-verification/?ch=gh-data) | 接码 | 接码/验证 | ¥0.38 | 73% | ¥0.38 – ¥0.43 |
 | [PayPal 接码](https://aiprice.io/stock/paypal-phone-verification/?ch=gh-data) | 接码 | 接码/验证 | ¥0.41 | 71% | ¥0.41 – ¥3.09 |
-| [Kiro 普号 / Free](https://aiprice.io/stock/kiro-account/?ch=gh-data) | 其他 | 工具账号 | ¥0.61 | 75% | ¥0.61 – ¥1.23 |
-| [Cursor 账号](https://aiprice.io/stock/cursor-account/?ch=gh-data) | 其他 | 工具账号 | ¥0.8 | 86% | ¥0.8 – ¥1.75 |
+| [Cursor 账号](https://aiprice.io/stock/cursor-account/?ch=gh-data) | 其他 | 工具账号 | ¥0.8 | 82% | ¥0.8 – ¥1.75 |
+| [Codex / ChatGPT 周边与自助服务](https://aiprice.io/stock/chatgpt-codex-service/?ch=gh-data) | ChatGPT | 辅助服务 | ¥0.82 | 68% | ¥0.82 – ¥1.03 |
+| [多邻国 Super 会员](https://aiprice.io/stock/duolingo-super/?ch=gh-data) | 其他 | 订阅/会员 | ¥0.85 | 25% | ¥0.85 – ¥6.99 |
 
 ## 当天变动
 
-对比 2026-12-16，17 个商品的在售最低价发生变化。完整明细见 [data/changes/2026-12-17.md](data/changes/2026-12-17.md)。
+对比 2026-12-17，21 个商品的在售最低价发生变化。完整明细见 [data/changes/2026-12-18.md](data/changes/2026-12-18.md)。
 
-**降价**：Gmail / Google 邮箱 ¥7→¥0.1、ChatGPT Pro 500刀档 成品号 ¥515.00→¥410.97
+**降价**：Kiro Pro / 额度号 ¥133.64→¥72.1、Gemini Plus ¥10.79→¥8
 
-**涨价**：Claude KYC 认证 ¥1.13→¥56.54、Google AI Ultra 20x ¥53.56→¥204.57
+**涨价**：Gemini Pro 充值/开通 ¥14.42→¥38、Kiro 普号 / Free ¥0.61→¥1.23
 
-**库存变化**：ChatGPT Plus 正价代充 +96、Gemini Pro 成品号 -68、Gmail / Google 邮箱 +63
+**库存变化**：ChatGPT Plus 试用订阅 -190、Muse AI 账号 +114、OpenAI / ChatGPT 接码 +73
 
 ## 数据文件
 
