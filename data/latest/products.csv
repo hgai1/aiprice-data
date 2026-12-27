@@ -1,68 +1,69 @@
 date,snapshot_id,name,slug,platform,type,offers_total,in_stock,stock_rate,lowest,cheap5_high,spread
-2026-12-26,20261226100726-a4bacaba3a25,真人 / KYC 验证,identity-verification,接码,接码/验证,2,0,0.0,0,736.45,
-2026-12-26,20261226100726-a4bacaba3a25,Grok 普号 / 体验号,grok-account,Grok,成品账号,76,28,0.3684,0.01,0.03,3.0
-2026-12-26,20261226100726-a4bacaba3a25,Muse AI 账号,muse-ai-account,其他,工具账号,823,587,0.7132,0.01,0.02,2.0
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT 普号,chatgpt-free-account,ChatGPT,成品账号,653,381,0.5835,0.02,0.02,1.0
-2026-12-26,20261226100726-a4bacaba3a25,Outlook / Hotmail 邮箱,outlook-account,邮箱,邮箱/账号,293,187,0.6382,0.02,0.02,1.0
-2026-12-26,20261226100726-a4bacaba3a25,iCloud 邮箱,icloud-email,邮箱,邮箱/账号,102,63,0.6176,0.02,0.02,1.0
-2026-12-26,20261226100726-a4bacaba3a25,其他邮箱,email-account,邮箱,邮箱/账号,100,63,0.63,0.1,0.9,9.0
-2026-12-26,20261226100726-a4bacaba3a25,Dreamina / 即梦,dreamina-account,其他,工具账号,147,119,0.8095,0.14,61.8,441.43
-2026-12-26,20261226100726-a4bacaba3a25,Grok Premium,super-grok,Grok,订阅/会员,275,165,0.6,0.28,56.54,201.93
-2026-12-26,20261226100726-a4bacaba3a25,Google / Gemini 接码,google-phone-verification,接码,接码/验证,154,124,0.8052,0.29,0.32,1.1
-2026-12-26,20261226100726-a4bacaba3a25,PayPal 接码,paypal-phone-verification,接码,接码/验证,14,10,0.7143,0.41,3.09,7.54
-2026-12-26,20261226100726-a4bacaba3a25,Kiro 普号 / Free,kiro-account,其他,工具账号,23,16,0.6957,0.56,0.65,1.16
-2026-12-26,20261226100726-a4bacaba3a25,OpenAI / ChatGPT 接码,openai-phone-verification,接码,接码/验证,489,294,0.6012,0.72,0.92,1.28
-2026-12-26,20261226100726-a4bacaba3a25,Codex / ChatGPT 周边与自助服务,chatgpt-codex-service,ChatGPT,辅助服务,102,70,0.6863,0.74,0.9,1.22
-2026-12-26,20261226100726-a4bacaba3a25,多邻国 Super 会员,duolingo-super,其他,订阅/会员,21,14,0.6667,0.75,1.95,2.6
-2026-12-26,20261226100726-a4bacaba3a25,Cursor 账号,cursor-account,其他,工具账号,61,47,0.7705,0.8,1.75,2.19
-2026-12-26,20261226100726-a4bacaba3a25,Gmail / Google 邮箱,gmail-account,邮箱,邮箱/账号,942,576,0.6115,0.85,5.65,6.65
-2026-12-26,20261226100726-a4bacaba3a25,虚拟卡,virtual-card,其他,虚拟卡,76,61,0.8026,0.87,1.5,1.72
-2026-12-26,20261226100726-a4bacaba3a25,通用接码,phone-verification,接码,接码/验证,109,96,0.8807,1.01,1.03,1.02
-2026-12-26,20261226100726-a4bacaba3a25,Claude / Anthropic 接码,claude-phone-verification,接码,接码/验证,44,35,0.7955,1.03,1.34,1.3
-2026-12-26,20261226100726-a4bacaba3a25,Cursor 接码,cursor-phone-verification,接码,接码/验证,35,32,0.9143,1.03,1.74,1.69
-2026-12-26,20261226100726-a4bacaba3a25,Meta / Muse 接码,muse-phone-verification,接码,接码/验证,41,37,0.9024,1.03,1.34,1.3
-2026-12-26,20261226100726-a4bacaba3a25,Instagram / Threads 接码,instagram-phone-verification,接码,接码/验证,15,14,0.9333,1.03,2.56,2.49
-2026-12-26,20261226100726-a4bacaba3a25,Claude 普号 / 兑换号,claude-account,Claude,成品账号,322,230,0.7143,1.39,1.8,1.29
-2026-12-26,20261226100726-a4bacaba3a25,X / 推特账号,x-twitter-account,其他,工具账号,19,12,0.6316,1.93,2.42,1.25
-2026-12-26,20261226100726-a4bacaba3a25,Telegram 账号,telegram-account,其他,工具账号,27,18,0.6667,3,5.49,1.83
-2026-12-26,20261226100726-a4bacaba3a25,Notion 商业版,notion-business,其他,订阅/会员,52,40,0.7692,5.49,5.55,1.01
-2026-12-26,20261226100726-a4bacaba3a25,社媒账号,social-media-account,其他,工具账号,23,9,0.3913,5.98,10.18,1.7
-2026-12-26,20261226100726-a4bacaba3a25,Suno 账号,suno-account,其他,工具账号,12,10,0.8333,6.25,82.24,13.16
-2026-12-26,20261226100726-a4bacaba3a25,谷歌 / 反重力扫码代过 · 教程,antigravity-service,Gemini,接码/验证,121,107,0.8843,8,8.22,1.03
-2026-12-26,20261226100726-a4bacaba3a25,Telegram Premium / Pro 会员,telegram-premium,其他,订阅/会员,21,11,0.5238,10,105,10.5
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Team / Business,chatgpt-team-business,ChatGPT,订阅/会员,1243,553,0.4449,10.89,14.06,1.29
-2026-12-26,20261226100726-a4bacaba3a25,Gemini 普号 / 反重力资格号,gemini-free-account,Gemini,成品账号,294,191,0.6497,11.31,13.19,1.17
-2026-12-26,20261226100726-a4bacaba3a25,Apple ID / 苹果账号,apple-id-account,其他,工具账号,19,3,0.1579,17.64,26.01,1.47
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Plus 试用订阅,chatgpt-plus,ChatGPT,订阅/会员,2409,1148,0.4765,20,21.96,1.1
-2026-12-26,20261226100726-a4bacaba3a25,Claude KYC 认证,claude-kyc-verification,Claude,接码/验证,142,128,0.9014,23.57,72.1,3.06
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Go,chatgpt-go,ChatGPT,订阅/会员,315,270,0.8571,27.75,27.89,1.01
-2026-12-26,20261226100726-a4bacaba3a25,Gemini Plus,gemini-plus,Gemini,订阅/会员,55,20,0.3636,35,40.56,1.16
-2026-12-26,20261226100726-a4bacaba3a25,Gemini Pro 充值/开通,gemini-pro-recharge,Gemini,订阅/会员,570,430,0.7544,36.19,66.82,1.85
-2026-12-26,20261226100726-a4bacaba3a25,Codex 额度充值,chatgpt-codex-credits,ChatGPT,订阅/会员,572,512,0.8951,38.45,44.16,1.15
-2026-12-26,20261226100726-a4bacaba3a25,教育邮箱,education-email,邮箱,邮箱/账号,15,10,0.6667,41.12,45.23,1.1
-2026-12-26,20261226100726-a4bacaba3a25,Grok Plus,super-grok-lite,Grok,订阅/会员,206,151,0.733,50,52.43,1.05
-2026-12-26,20261226100726-a4bacaba3a25,Gemini Pro 成品号,gemini-pro-year,Gemini,成品账号,444,78,0.1757,50.88,54.49,1.07
-2026-12-26,20261226100726-a4bacaba3a25,Google AI Ultra 20x,gemini-ultra,Gemini,订阅/会员,367,272,0.7411,51.5,175.1,3.4
-2026-12-26,20261226100726-a4bacaba3a25,礼品卡,gift-card,其他,礼品卡,45,17,0.3778,56.08,82.55,1.47
-2026-12-26,20261226100726-a4bacaba3a25,Claude Pro 成品号,claude-pro-month-account,Claude,成品账号,211,165,0.782,56.54,180.4,3.19
-2026-12-26,20261226100726-a4bacaba3a25,Kiro Pro / 额度号,kiro-pro-account,其他,工具账号,62,47,0.7581,61.8,113.08,1.83
-2026-12-26,20261226100726-a4bacaba3a25,X Premium / 推特会员,x-twitter-premium,其他,订阅/会员,5,4,0.8,84.3,1007.44,11.95
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Plus 正价代充,chatgpt-plus-recharge,ChatGPT,订阅/会员,1120,898,0.8018,107,108,1.01
-2026-12-26,20261226100726-a4bacaba3a25,Claude Pro 代充,claude-pro-month,Claude,订阅/会员,188,110,0.5851,128,143.92,1.12
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Pro 100刀档 成品号,chatgpt-pro-5x-account,ChatGPT,成品账号,89,61,0.6854,185.04,536.62,2.9
-2026-12-26,20261226100726-a4bacaba3a25,Google AI Ultra 5x,gemini-ultra-5x,Gemini,订阅/会员,353,255,0.7224,200,493.44,2.47
-2026-12-26,20261226100726-a4bacaba3a25,Grok Super,grok-super,Grok,订阅/会员,143,110,0.7692,260,660,2.54
-2026-12-26,20261226100726-a4bacaba3a25,Perplexity 账号,perplexity-account,其他,工具账号,6,4,0.6667,300,538.84,1.8
-2026-12-26,20261226100726-a4bacaba3a25,Claude Team Standard,claude-team-standard,Claude,订阅/会员,5,2,0.4,411.2,451.19,1.1
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Pro 100刀档 代充,chatgpt-pro-5x,ChatGPT,订阅/会员,1130,937,0.8292,582,599.38,1.03
-2026-12-26,20261226100726-a4bacaba3a25,Grok Ultra,super-grok-heavy,Grok,订阅/会员,165,121,0.7333,632.21,653.48,1.03
-2026-12-26,20261226100726-a4bacaba3a25,Claude Max 5x 代充,claude-max-5x,Claude,订阅/会员,139,111,0.7986,668.2,740.16,1.11
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Pro 500刀档 成品号,chatgpt-pro-500-account,ChatGPT,成品账号,72,60,0.8333,699.04,1130.8,1.62
-2026-12-26,20261226100726-a4bacaba3a25,Claude Max 5x 成品号,claude-max-5x-account,Claude,成品账号,36,19,0.5278,714.46,1273.69,1.78
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Pro 200刀档 成品号,chatgpt-pro-20x-account,ChatGPT,成品账号,63,45,0.7143,726.15,814,1.12
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Pro 200刀档 代充,chatgpt-pro-20x,ChatGPT,订阅/会员,934,799,0.8555,970,985,1.02
-2026-12-26,20261226100726-a4bacaba3a25,Claude Team Premium,claude-team-premium,Claude,订阅/会员,34,25,0.7353,1170.89,1200,1.02
-2026-12-26,20261226100726-a4bacaba3a25,Claude Max 20x 成品号,claude-max-20x-account,Claude,成品账号,64,42,0.6562,1318.4,2158.8,1.64
-2026-12-26,20261226100726-a4bacaba3a25,Claude Max 20x 代充,claude-max-20x,Claude,订阅/会员,106,85,0.8019,1450,1529.66,1.05
-2026-12-26,20261226100726-a4bacaba3a25,ChatGPT Pro 500刀档 代充,chatgpt-pro-500,ChatGPT,订阅/会员,450,377,0.8378,2900,2960,1.02
-2026-12-26,20261226100726-a4bacaba3a25,Windsurf 账号,windsurf-account,其他,工具账号,0,0,0,,,
+2026-12-27,20261227110509-1d616aee5be2,真人 / KYC 验证,identity-verification,接码,接码/验证,2,0,0.0,0,736.45,
+2026-12-27,20261227110509-1d616aee5be2,Grok 普号 / 体验号,grok-account,Grok,成品账号,76,25,0.3289,0.01,0.03,3.0
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT 普号,chatgpt-free-account,ChatGPT,成品账号,684,447,0.6535,0.02,0.02,1.0
+2026-12-27,20261227110509-1d616aee5be2,Outlook / Hotmail 邮箱,outlook-account,邮箱,邮箱/账号,313,198,0.6326,0.02,0.02,1.0
+2026-12-27,20261227110509-1d616aee5be2,iCloud 邮箱,icloud-email,邮箱,邮箱/账号,107,64,0.5981,0.02,0.03,1.5
+2026-12-27,20261227110509-1d616aee5be2,OpenAI / ChatGPT 接码,openai-phone-verification,接码,接码/验证,483,350,0.7246,0.05,0.93,18.6
+2026-12-27,20261227110509-1d616aee5be2,其他邮箱,email-account,邮箱,邮箱/账号,125,81,0.648,0.1,1.03,10.3
+2026-12-27,20261227110509-1d616aee5be2,Dreamina / 即梦,dreamina-account,其他,工具账号,147,119,0.8095,0.14,61.8,441.43
+2026-12-27,20261227110509-1d616aee5be2,Muse AI 账号,muse-ai-account,Muse,工具账号,947,718,0.7582,0.21,0.22,1.05
+2026-12-27,20261227110509-1d616aee5be2,Google / Gemini 接码,google-phone-verification,接码,接码/验证,159,135,0.8491,0.29,0.32,1.1
+2026-12-27,20261227110509-1d616aee5be2,Gmail / Google 邮箱,gmail-account,邮箱,邮箱/账号,957,515,0.5381,0.37,0.89,2.41
+2026-12-27,20261227110509-1d616aee5be2,PayPal 接码,paypal-phone-verification,接码,接码/验证,13,9,0.6923,0.41,3.09,7.54
+2026-12-27,20261227110509-1d616aee5be2,GitHub / Copilot,github-account,其他,工具账号,46,35,0.7609,0.7,0.72,1.03
+2026-12-27,20261227110509-1d616aee5be2,Codex / ChatGPT 周边与自助服务,chatgpt-codex-service,ChatGPT,辅助服务,105,74,0.7048,0.74,0.9,1.22
+2026-12-27,20261227110509-1d616aee5be2,多邻国 Super 会员,duolingo-super,其他,订阅/会员,21,14,0.6667,0.75,1.95,2.6
+2026-12-27,20261227110509-1d616aee5be2,Cursor 账号,cursor-account,其他,工具账号,63,49,0.7778,0.8,1.75,2.19
+2026-12-27,20261227110509-1d616aee5be2,虚拟卡,virtual-card,其他,虚拟卡,81,66,0.8148,0.87,1.5,1.72
+2026-12-27,20261227110509-1d616aee5be2,通用接码,phone-verification,接码,接码/验证,98,87,0.8878,1.01,1.03,1.02
+2026-12-27,20261227110509-1d616aee5be2,Claude / Anthropic 接码,claude-phone-verification,接码,接码/验证,72,63,0.875,1.03,1.55,1.5
+2026-12-27,20261227110509-1d616aee5be2,Cursor 接码,cursor-phone-verification,接码,接码/验证,34,31,0.9118,1.03,1.79,1.74
+2026-12-27,20261227110509-1d616aee5be2,Meta / Muse 接码,muse-phone-verification,接码,接码/验证,40,36,0.9,1.03,1.34,1.3
+2026-12-27,20261227110509-1d616aee5be2,Instagram / Threads 接码,instagram-phone-verification,接码,接码/验证,15,14,0.9333,1.03,2.8,2.72
+2026-12-27,20261227110509-1d616aee5be2,Claude 普号 / 兑换号,claude-account,Claude,成品账号,338,252,0.7456,1.39,1.77,1.27
+2026-12-27,20261227110509-1d616aee5be2,谷歌 / 反重力扫码代过 · 教程,antigravity-service,Gemini,接码/验证,142,127,0.8944,2.05,8.22,4.01
+2026-12-27,20261227110509-1d616aee5be2,Kiro 普号 / Free,kiro-account,其他,工具账号,12,1,0.0833,2.71,2.71,1.0
+2026-12-27,20261227110509-1d616aee5be2,X / 推特账号,x-twitter-account,其他,工具账号,21,14,0.6667,2.96,3.6,1.22
+2026-12-27,20261227110509-1d616aee5be2,Telegram 账号,telegram-account,其他,工具账号,27,18,0.6667,3,5.49,1.83
+2026-12-27,20261227110509-1d616aee5be2,Claude KYC 认证,claude-kyc-verification,Claude,接码/验证,138,124,0.8986,4.17,72.1,17.29
+2026-12-27,20261227110509-1d616aee5be2,Notion 商业版,notion-business,其他,订阅/会员,54,42,0.7778,5.39,5.55,1.03
+2026-12-27,20261227110509-1d616aee5be2,社媒账号,social-media-account,其他,工具账号,20,9,0.45,5.96,10.04,1.68
+2026-12-27,20261227110509-1d616aee5be2,Suno 账号,suno-account,其他,工具账号,12,10,0.8333,6.25,82.24,13.16
+2026-12-27,20261227110509-1d616aee5be2,Gemini 普号 / 反重力资格号,gemini-free-account,Gemini,成品账号,317,205,0.6467,7.4,13.2,1.78
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Team / Business,chatgpt-team-business,ChatGPT,订阅/会员,1233,635,0.515,8.65,9.06,1.05
+2026-12-27,20261227110509-1d616aee5be2,Telegram Premium / Pro 会员,telegram-premium,其他,订阅/会员,21,11,0.5238,10,105,10.5
+2026-12-27,20261227110509-1d616aee5be2,Apple ID / 苹果账号,apple-id-account,其他,工具账号,18,2,0.1111,17.64,19.5,1.11
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Plus 试用订阅,chatgpt-plus,ChatGPT,订阅/会员,2440,1279,0.5242,20.56,22,1.07
+2026-12-27,20261227110509-1d616aee5be2,Gemini Plus,gemini-plus,Gemini,订阅/会员,69,31,0.4493,20.6,29.36,1.43
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Go,chatgpt-go,ChatGPT,订阅/会员,323,277,0.8576,27.75,27.89,1.01
+2026-12-27,20261227110509-1d616aee5be2,Gemini Pro 成品号,gemini-pro-year,Gemini,成品账号,453,161,0.3554,28,33.18,1.19
+2026-12-27,20261227110509-1d616aee5be2,Gemini Pro 充值/开通,gemini-pro-recharge,Gemini,订阅/会员,603,466,0.7728,33.2,64.25,1.94
+2026-12-27,20261227110509-1d616aee5be2,Codex 额度充值,chatgpt-codex-credits,ChatGPT,订阅/会员,589,527,0.8947,38.34,41.63,1.09
+2026-12-27,20261227110509-1d616aee5be2,Grok Plus,super-grok-lite,Grok,订阅/会员,205,155,0.7561,39.02,44.17,1.13
+2026-12-27,20261227110509-1d616aee5be2,教育邮箱,education-email,邮箱,邮箱/账号,14,10,0.7143,41.12,45.23,1.1
+2026-12-27,20261227110509-1d616aee5be2,Grok Premium,super-grok,Grok,订阅/会员,253,137,0.5415,46.26,62,1.34
+2026-12-27,20261227110509-1d616aee5be2,Google AI Ultra 20x,gemini-ultra,Gemini,订阅/会员,369,277,0.7507,51.5,169.95,3.3
+2026-12-27,20261227110509-1d616aee5be2,礼品卡,gift-card,其他,礼品卡,48,21,0.4375,56.08,79.13,1.41
+2026-12-27,20261227110509-1d616aee5be2,Claude Pro 成品号,claude-pro-month-account,Claude,成品账号,208,164,0.7885,56.54,210,3.71
+2026-12-27,20261227110509-1d616aee5be2,Kiro Pro / 额度号,kiro-pro-account,其他,工具账号,64,46,0.7188,56.65,128.13,2.26
+2026-12-27,20261227110509-1d616aee5be2,X Premium / 推特会员,x-twitter-premium,其他,订阅/会员,5,5,1.0,82.5,315,3.82
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Plus 正价代充,chatgpt-plus-recharge,ChatGPT,订阅/会员,1108,895,0.8078,107,108,1.01
+2026-12-27,20261227110509-1d616aee5be2,Claude Pro 代充,claude-pro-month,Claude,订阅/会员,189,117,0.619,128,143.64,1.12
+2026-12-27,20261227110509-1d616aee5be2,Claude Team Standard,claude-team-standard,Claude,订阅/会员,7,4,0.5714,145.49,1475.17,10.14
+2026-12-27,20261227110509-1d616aee5be2,Claude Team Premium,claude-team-premium,Claude,订阅/会员,35,25,0.7143,160.38,1179,7.35
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Pro 200刀档 成品号,chatgpt-pro-20x-account,ChatGPT,成品账号,67,49,0.7313,174.59,779.74,4.47
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Pro 100刀档 成品号,chatgpt-pro-5x-account,ChatGPT,成品账号,89,64,0.7191,185.04,536.62,2.9
+2026-12-27,20261227110509-1d616aee5be2,Google AI Ultra 5x,gemini-ultra-5x,Gemini,订阅/会员,375,310,0.8267,188.25,409.94,2.18
+2026-12-27,20261227110509-1d616aee5be2,Perplexity 账号,perplexity-account,其他,工具账号,6,4,0.6667,300,551.83,1.84
+2026-12-27,20261227110509-1d616aee5be2,Grok Super,grok-super,Grok,订阅/会员,131,97,0.7405,415.09,660,1.59
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Pro 100刀档 代充,chatgpt-pro-5x,ChatGPT,订阅/会员,1139,941,0.8262,582,599.32,1.03
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Pro 500刀档 成品号,chatgpt-pro-500-account,ChatGPT,成品账号,80,69,0.8625,616.8,719.6,1.17
+2026-12-27,20261227110509-1d616aee5be2,Grok Ultra,super-grok-heavy,Grok,订阅/会员,154,110,0.7143,632.21,653.48,1.03
+2026-12-27,20261227110509-1d616aee5be2,Claude Max 5x 代充,claude-max-5x,Claude,订阅/会员,114,89,0.7807,720,759.99,1.06
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Pro 200刀档 代充,chatgpt-pro-20x,ChatGPT,订阅/会员,957,820,0.8568,970,985,1.02
+2026-12-27,20261227110509-1d616aee5be2,Claude Max 5x 成品号,claude-max-5x-account,Claude,成品账号,27,14,0.5185,1100,1328.7,1.21
+2026-12-27,20261227110509-1d616aee5be2,Claude Max 20x 代充,claude-max-20x,Claude,订阅/会员,102,82,0.8039,1450,1529.66,1.05
+2026-12-27,20261227110509-1d616aee5be2,Claude Max 20x 成品号,claude-max-20x-account,Claude,成品账号,60,38,0.6333,1610.93,2158.8,1.34
+2026-12-27,20261227110509-1d616aee5be2,ChatGPT Pro 500刀档 代充,chatgpt-pro-500,ChatGPT,订阅/会员,454,381,0.8392,2900,2960,1.02
+2026-12-27,20261227110509-1d616aee5be2,Windsurf 账号,windsurf-account,其他,工具账号,0,0,0,,,
